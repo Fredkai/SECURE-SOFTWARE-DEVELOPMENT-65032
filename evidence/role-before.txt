@@ -1,0 +1,15 @@
+test_role_change_requires_new_sign_in (test_security.LifecycleTests.test_role_change_requires_new_sign_in) ... FAIL
+
+======================================================================
+FAIL: test_role_change_requires_new_sign_in (test_security.LifecycleTests.test_role_change_requires_new_sign_in)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File ".\test_security.py", line 18, in test_role_change_requires_new_sign_in
+    with self.assertRaises(PermissionError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+AssertionError: PermissionError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 3.789s
+
+FAILED (failures=1)

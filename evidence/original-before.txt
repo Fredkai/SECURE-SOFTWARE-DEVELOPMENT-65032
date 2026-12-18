@@ -1,0 +1,33 @@
+test_01_owner_read (test_portal.RegistrationTests.test_01_owner_read) ... ok
+test_02_peer_read_denied (test_portal.RegistrationTests.test_02_peer_read_denied) ... ok
+test_03_peer_write_denied_and_unchanged (test_portal.RegistrationTests.test_03_peer_write_denied_and_unchanged) ... ok
+test_04_student_cannot_publish (test_portal.RegistrationTests.test_04_student_cannot_publish) ... ok
+test_05_registrar_can_read (test_portal.RegistrationTests.test_05_registrar_can_read) ... ERROR
+test_06_registrar_can_publish (test_portal.RegistrationTests.test_06_registrar_can_publish) ... ok
+test_07_registrar_cannot_enroll_for_student (test_portal.RegistrationTests.test_07_registrar_cannot_enroll_for_student) ... ok
+test_08_wrong_password_denied (test_portal.RegistrationTests.test_08_wrong_password_denied) ... ok
+test_09_logout_invalidates_access (test_portal.RegistrationTests.test_09_logout_invalidates_access) ... ok
+test_10_expiry_boundary (test_portal.RegistrationTests.test_10_expiry_boundary) ... ok
+test_11_course_format_and_catalog (test_portal.RegistrationTests.test_11_course_format_and_catalog) ... ok
+test_12_log_records_denial_without_token (test_portal.RegistrationTests.test_12_log_records_denial_without_token) ... ok
+test_13_persistence_after_reopen (test_portal.RegistrationTests.test_13_persistence_after_reopen) ... ok
+test_14_duplicate_is_idempotent (test_portal.RegistrationTests.test_14_duplicate_is_idempotent) ... ok
+
+======================================================================
+ERROR: test_05_registrar_can_read (test_portal.RegistrationTests.test_05_registrar_can_read)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File ".\test_portal.py", line 43, in test_05_registrar_can_read
+    self.assertEqual(self.p.schedule(self.j,'alice'),['CS101'])
+                     ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File ".\portal.py", line 76, in schedule
+    self._authorize(token, 'read', owner)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File ".\portal.py", line 72, in _authorize
+    raise PermissionError('Access denied')
+PermissionError: Access denied
+
+----------------------------------------------------------------------
+Ran 14 tests in 3.955s
+
+FAILED (errors=1)

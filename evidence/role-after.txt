@@ -1,0 +1,6 @@
+test_role_change_requires_new_sign_in (test_security.LifecycleTests.test_role_change_requires_new_sign_in) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 5.865s
+
+OK
