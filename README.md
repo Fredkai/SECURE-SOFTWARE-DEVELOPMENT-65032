@@ -43,3 +43,9 @@ The GitHub repository distributes the application and its workflow packages a la
 
 Replace the presenter fields, confirm topic approval and team responsibilities, conduct the assigned reviews, complete the manual test log, record your own contribution and verify the evidence before submission. Each team member needs two documented peer code reviews. Follow the course AI policy. Codex helped interpret the supplied brief, construct this example and tests, correct the role policy, compile evidence and draft documentation and slides. Identify what you used, summarize your prompts and record what you verified yourself.
 
+
+## Editable coursework drafts
+
+[Project proposal](docs/Project-Proposal.docx) · [Assurance report](docs/Assurance-Report-Draft.docx) · [Verified GitHub run 50317835114](https://github.com/Fredkai/SECURE-SOFTWARE-DEVELOPMENT-65032/actions/runs/50317835114)
+
+The recorded workflow succeeded at 64aee27. Check the latest run after further edits. Keep personal reflections and student IDs out of the public copy.
