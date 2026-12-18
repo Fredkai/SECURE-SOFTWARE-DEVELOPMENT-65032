@@ -1,2 +1,2 @@
-﻿# No third-party Python distributions are required at runtime.
+# No third-party Python distributions are required at runtime.
 # CPython 3.14 with sqlite3 and OpenSSL-backed hashlib.scrypt is used in the lab.

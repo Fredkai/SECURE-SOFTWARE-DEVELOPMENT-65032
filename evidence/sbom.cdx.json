@@ -1,0 +1,56 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "name": "Campus Registration",
+      "version": "0.1.0",
+      "type": "application",
+      "bom-ref": "portal"
+    }
+  },
+  "components": [
+    {
+      "type": "application",
+      "name": "CPython",
+      "version": "3.14.4",
+      "bom-ref": "CPython"
+    },
+    {
+      "type": "library",
+      "name": "SQLite",
+      "version": "3.50.4",
+      "bom-ref": "SQLite"
+    },
+    {
+      "type": "library",
+      "name": "OpenSSL",
+      "version": "3.0.19",
+      "bom-ref": "OpenSSL"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "portal",
+      "dependsOn": [
+        "CPython"
+      ]
+    },
+    {
+      "ref": "CPython",
+      "dependsOn": [
+        "SQLite",
+        "OpenSSL"
+      ]
+    },
+    {
+      "ref": "SQLite",
+      "dependsOn": []
+    },
+    {
+      "ref": "OpenSSL",
+      "dependsOn": []
+    }
+  ]
+}
