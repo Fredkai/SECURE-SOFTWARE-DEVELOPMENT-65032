@@ -1,4 +1,8 @@
-SecureCampus is a university course registration system that allows students to enroll in courses and view their schedules securely. Registrars can publish courses, manage academic information and review security logs.
+
+Kayitare Fred
+Album: 65032
+Secure Software Development 
+Secure Campus is a university course registration system that allows students to enroll in courses and view their schedules securely. Registrars can publish courses, manage academic information and review security logs.
 
 Technologies Used
 
